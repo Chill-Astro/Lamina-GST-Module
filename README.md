@@ -11,15 +11,6 @@ A Simple GST Calculator for Lamina ✦ !
 
 ---
 
-## Installation :
-
-- Open Menu > Scroll Down > Press "Add" 
-- Open `Chill-Astro.GST.lamina`
-
-Enjoy! :)
-
----
-
 ## Module Code :
 
       {
