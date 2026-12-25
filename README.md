@@ -1,5 +1,5 @@
   <kbd>    
-    <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5c7396e3-3262-4ee8-a515-21a4c48224e6" />
+    <img width="1920" height="1080" alt="image" src="https://chill-astro.github.io/assets/images/lamina-gst.webp" />
   </kbd>
 </p>
 
